@@ -1,0 +1,237 @@
+/* =======================
+      MAIN SHOP PAGE
+======================== */
+.shop {
+  padding: 80px 8%;
+  background: #f8f9fa;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.shop-title-section {
+  text-align: center;
+  margin: 60px 0 30px;
+}
+
+.shop-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: #111;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.shop-title-line {
+  width: 180px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff4d6d, #ff758c);
+  border-radius: 2px;
+  margin: 0 auto 50px;
+}
+
+/* ============ PRODUCT GRID ============ */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+  padding: 10px;
+  margin: 0 auto;
+  max-width: 1300px;
+  box-sizing: border-box;
+}
+
+.shop-grid .item-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 15px;
+}
+
+.shop-grid .item-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* BUTTON */
+.shop-grid .item-card button {
+  margin-top: 15px;
+  padding: 10px 22px;
+  background: linear-gradient(90deg, #ff4d6d, #ff758c);
+  border: none;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.shop-grid .item-card button:hover {
+  background: linear-gradient(90deg, #ff758c, #ff4d6d);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(255, 77, 109, 0.3);
+}
+
+/* =======================
+   CATEGORY PAGE
+======================== */
+.shop-category {
+  width: 100%;
+  min-height: 100vh;
+  padding: 120px 6% 40px;
+  background: #f8f9fa;
+  box-sizing: border-box;
+}
+
+/* BANNER */
+.category-banner {
+  width: 100%;
+  height: 250px; /* 🔹 thodi kam height */
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+/* TITLE */
+.category-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: #111;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+/* GRID */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* NO ITEMS */
+.no-items {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  padding: 30px 0;
+}
+
+/* ITEM CARD */
+.item {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+  cursor: pointer;
+}
+
+.item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* IMAGE */
+.item-image {
+  width: 100%;
+  height: 210px; /* 🔹 thodi kam height from 240px */
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* NAME */
+.item-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* PRICES */
+.item-prices {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.new-price {
+  color: #ff4d6d;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.old-price {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 15px;
+}
+
+/* VIEW BUTTON */
+.view-btn {
+  background: linear-gradient(90deg, #ff4d6d, #ff758c);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background: linear-gradient(90deg, #ff758c, #ff4d6d);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(255, 77, 109, 0.3);
+}
+
+/* =======================
+        RESPONSIVE
+======================== */
+@media (max-width: 768px) {
+  .shop {
+    padding: 60px 5%;
+  }
+
+  .shop-title {
+    font-size: 28px;
+  }
+
+  .category-banner {
+    height: 180px; /* 🔹 aur thodi kam for tablets */
+  }
+
+  .item-image {
+    height: 180px; /* 🔹 thodi kam for tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .shop {
+    padding: 50px 4%;
+  }
+
+  .shop-title {
+    font-size: 24px;
+  }
+
+  .category-title {
+    font-size: 24px;
+  }
+
+  .item-image {
+    height: 150px; /* 🔹 mobile height kam kiya */
+  }
+}

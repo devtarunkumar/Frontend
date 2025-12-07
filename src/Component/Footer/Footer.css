@@ -1,0 +1,137 @@
+.footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 35px 20px 20px;  /* Default desktop padding */
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+.footer-logo h2 {
+  font-size: 24px;
+  letter-spacing: 1.5px;
+  color: #ff4d6d;
+  margin-bottom: 6px;
+}
+
+.footer-logo p {
+  color: #ccc;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 0;
+  margin-bottom: 15px;
+  flex-wrap: wrap; /* Wrap on smaller screens */
+}
+
+.footer-links li {
+  cursor: pointer;
+  font-size: 15px;
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #ff4d6d;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 15px;
+  flex-wrap: wrap; /* Wrap on smaller screens */
+}
+
+.social-icon {
+  font-size: 22px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #ff4d6d;
+  transform: scale(1.15);
+}
+
+.footer-copyright {
+  margin-top: 10px;
+}
+
+.footer-copyright hr {
+  border: 0;
+  height: 1px;
+  background: #333;
+  margin-bottom: 8px;
+}
+
+.footer-copyright p {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.footer-container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  width: 100%;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+/* ---------------- Responsive Media Queries ---------------- */
+@media (max-width: 768px) {
+  .footer-logo h2 {
+    font-size: 22px;
+  }
+
+  .footer-links li {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .social-icon {
+    font-size: 20px;
+    margin-bottom: 5px;
+  }
+
+  .footer {
+    padding: 30px 15px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-logo h2 {
+    font-size: 20px;
+  }
+
+  .footer-logo p,
+  .footer-links li,
+  .footer-copyright p {
+    font-size: 12px;
+  }
+
+  .social-icon {
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .footer {
+    padding: 25px 10px 10px;
+  }
+
+  .footer-links {
+    gap: 15px;
+  }
+
+  .footer-social {
+    gap: 12px;
+  }
+}

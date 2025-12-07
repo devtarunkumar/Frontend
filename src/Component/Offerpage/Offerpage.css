@@ -1,0 +1,90 @@
+.offers-page {
+  margin-top: 100px;
+  padding: 40px;
+  background: #f7f7f7;
+  min-height: 100vh;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Grid */
+.offer-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Offer Card */
+.offer-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Banner Image */
+.offer-banner {
+  width: 100%;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.offer-banner img {
+  width: 90%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: 0.3s ease;
+}
+
+.offer-banner img:hover {
+  transform: scale(1.03);
+}
+
+/* ===============================
+        RESPONSIVE
+=============================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .offer-banner img {
+    max-height: 220px;
+  }
+
+  .offer-grid {
+    gap: 18px;
+  }
+
+  .offer-card {
+    padding: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .offers-page {
+    padding: 25px 15px;
+  }
+
+  .offer-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .offer-card {
+    padding: 15px;
+  }
+
+  .offer-banner img {
+    max-height: 180px;
+    width: 100%;
+  }
+}

@@ -1,0 +1,319 @@
+[
+  {
+    "id": 1,
+    "name": "Men Casual Shirt",
+    "category": "men",
+    "price": 799,
+    "image": "https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/27449756/2024/2/8/b178b9bf-5b8c-4fee-834f-b473d96a31c31707412738216HERENOWMenSlimFitCasualShirt6.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Men Denim Jacket",
+    "category": "men",
+    "price": 1299,
+    "image": "https://www.beyoung.in/api/cache/catalog/products/new_winter_wear_5_10_2022/dark_blue_denim_jacket_for_men_base_02_12_2023_700x933.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Men Formal Shoes",
+    "category": "men",
+    "price": 1599,
+    "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/APRIL/1/f1j4g1wn_6a69de93ad774ccaa75a520fd0c90a0f.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Men Oversized T-Shirt",
+    "category": "men",
+    "price": 699,
+    "image": "https://strongsoul.in/cdn/shop/files/169233986803c85ff8c914e930002e3681d247079a.webp?v=1701759574&width=1080"
+  },
+  {
+    "id": 5,
+    "name": "Men Slim Fit Jeans",
+    "category": "men",
+    "price": 999,
+    "image": "https://www.tistabene.com/cdn/shop/files/MJS-0022E.jpg?v=1757080205"
+  },
+  {
+    "id": 6,
+    "name": "Men Sports Shoes",
+    "category": "men",
+    "price": 1899,
+    "image": "https://images.meesho.com/images/products/233816974/dcjas_512.webp?width=512"
+  },
+  {
+    "id": 7,
+    "name": "Men Hoodie",
+    "category": "men",
+    "price": 1199,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEqfBwoFvMGeo91kWcXH41MMxH_l5XpRjMQQ&s"
+  },
+  {
+    "id": 8,
+    "name": "Men Kurta",
+    "category": "men",
+    "price": 899,
+    "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/kurta/t/c/y/xxl-yellow-the-studio-original-imaguyfzgfhywbtr.jpeg?q=90"
+  },
+  {
+    "id": 9,
+    "name": "Men Track Pants",
+    "category": "men",
+    "price": 749,
+    "image": "https://cdn.shopify.com/s/files/1/0702/4338/5603/files/fort-collins-men-tan-regular-fit-track-pants-with-zipper-pockets-8095p-1.webp?v=1725282517&width=2048"
+  },
+  {
+    "id": 10,
+    "name": "Men Sunglasses",
+    "category": "men",
+    "price": 499,
+    "image": "https://assets.ajio.com/medias/sys_master/root/20240701/Qjv7/6681dd861d763220fa8a5365/-473Wx593H-700147514-black-MODEL.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Men Leather Wallet",
+    "category": "men",
+    "price": 399,
+    "image": "https://redhorns.in/cdn/shop/files/720NW_F_1.jpg?v=1705145431&width=3000"
+  },
+  {
+    "id": 12,
+    "name": "Men Check Shirt",
+    "category": "men",
+    "price": 799,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvOqHtlcJ-NOczgANyi2K7ldWOu80txnZB1w&s"
+  },
+  {
+    "id": 13,
+    "name": "Men Sports Jacket",
+    "category": "men",
+    "price": 2199,
+    "image": "https://www.jeffa.in/cdn/shop/files/3_da611dea-2484-4e80-86db-401b64c563ff.webp?v=1703505206"
+  },
+  {
+    "id": 14,
+    "name": "Men Sandals",
+    "category": "men",
+    "price": 699,
+    "image": "https://paragonfootwear.com/cdn/shop/products/PUK2221G_TAN_1.jpg?v=1757493118&width=1920"
+  },
+  {
+    "id": 15,
+    "name": "Men Office Bag",
+    "category": "men",
+    "price": 1499,
+    "image": "https://www.jiomart.com/images/product/original/rvs0auzxzh/i-dot-manufacturers-messenger-bag-office-laptop-bags-l-bags-l-laptop-bags-for-men-l-office-bags-l-bags-for-men-l-men-bags-l-messenger-bags-product-images-orvs0auzxzh-p607768334-5-202402051902.jpg?im=Resize=(420,420)"
+  },
+
+  {
+    "id": 16,
+    "name": "Women Floral Dress",
+    "category": "women",
+    "price": 999,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYCCTHi7jXILxBlXiYIRb82mL1vBQkb_bE0g&s"
+  },
+  {
+    "id": 17,
+    "name": "Women Denim Jacket",
+    "category": "women",
+    "price": 1399,
+    "image": "https://www.cottontraders.com/dw/image/v2/BCDM_PRD/on/demandware.static/-/Sites-cotton-master-catalog/default/dwf3457617/images/original/AD12222W_original_neutral_stonewash_574653.jpg?sw=549"
+  },
+  {
+    "id": 18,
+    "name": "Women Heels",
+    "category": "women",
+    "price": 899,
+    "image": "https://assets.ajio.com/medias/sys_master/root/20240103/8P11/65956459ddf7791519fefa6b/-473Wx593H-466942715-black-MODEL.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Women Kurti",
+    "category": "women",
+    "price": 799,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2AkPK0Ot3SouE12jY5paXrdBSSXMb5Div2g&s"
+  },
+  {
+    "id": 20,
+    "name": "Women Palazzo",
+    "category": "women",
+    "price": 699,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_p8lqbXzNTtYXNu0gdquT2DbktvrHLi-l8w&s"
+  },
+  {
+    "id": 21,
+    "name": "Women Handbag",
+    "category": "women",
+    "price": 1299,
+    "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/hand-messenger-bag/9/l/o/hand-bag178-11-2-exthb-178-handbag-exotic-8-5-original-imahc7m8ehchjh5m.jpeg?q=90"
+  },
+  {
+    "id": 22,
+    "name": "Women Top",
+    "category": "women",
+    "price": 599,
+    "image": "https://rukminim2.flixcart.com/image/368/490/xif0q/top/s/q/w/xs-top-apple-new-coffee-dream-beauty-fashion-original-imah2gg3uesufvfx.jpeg?q=90&crop=false"
+  },
+  {
+    "id": 23,
+    "name": "Women Jeans",
+    "category": "women",
+    "price": 999,
+    "image": "https://rukminim2.flixcart.com/image/412/494/xif0q/jean/m/z/j/32-gtladiesjeans384-guti-original-imah3zt9gatpppdh.jpeg?q=90&crop=false"
+  },
+  {
+    "id": 24,
+    "name": "Women Saree",
+    "category": "women",
+    "price": 1499,
+    "image": "https://www.soosi.co.in/cdn/shop/files/WhatsAppImage2024-12-30at4.40.58PM_1200x1200.jpg?v=1735569038"
+  },
+  {
+    "id": 25,
+    "name": "Women Sunglasses",
+    "category": "women",
+    "price": 499,
+    "image": "https://m.media-amazon.com/images/I/61qDaOZzfKL._AC_UY1100_.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Women Slippers",
+    "category": "women",
+    "price": 399,
+    "image": "https://assets.ajio.com/medias/sys_master/root/20240731/JBc8/66a94f846f60443f31daa516/-473Wx593H-700244141-pink-MODEL.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Women Jacket",
+    "category": "women",
+    "price": 1699,
+    "image": "https://www.iconicindia.com/cdn/shop/files/8907361570369_1.jpg?v=1757094213&width=1445"
+  },
+  {
+    "id": 28,
+    "name": "Women Long Skirt",
+    "category": "women",
+    "price": 899,
+    "image": "https://i.etsystatic.com/5609612/r/il/98e917/3350397374/il_570xN.3350397374_4j5b.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Women Kurti Set",
+    "category": "women",
+    "price": 1399,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ4YfKNe0Q8hZdWu-Ac7m9ulbkQHhNjJCl6g&s"
+  },
+  {
+    "id": 30,
+    "name": "Women Bracelet",
+    "category": "women",
+    "price": 299,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT-YeXlOwFRwcpEbTjGZqY77OvhP96EoQNDw&s"
+  },
+
+  {
+    "id": 31,
+    "name": "Kids T-Shirt",
+    "category": "kids",
+    "price": 399,
+    "image": "https://finebuy.co.in/wp-content/uploads/2023/07/black-tshirt-removebg-preview.webp"
+  },
+  {
+    "id": 32,
+    "name": "Kids Jeans",
+    "category": "kids",
+    "price": 499,
+    "image": "https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301030321VINTAGEWASH_1_1c795874-7e88-4ace-b2b6-c7d12c3d6cb8_800x.jpg?v=1758549020"
+  },
+  {
+    "id": 33,
+    "name": "Kids Frock",
+    "category": "kids",
+    "price": 599,
+    "image": "https://www.jiomart.com/images/product/original/rvriwubuvd/aashrun-kids-frocks-kids-dress-party-wear-party-frocks-fancy-frocks-fancy-frockrocks-rayon-frocks-rayon-frock-blue-frock-knee-length-frock-frock-for-girls-frocks-for-kids-baby-dress-baby-frocks-white-product-images-rvriwubuvd-0-202309081315.jpg?im=Resize=(500,630)"
+  },
+  {
+    "id": 34,
+    "name": "Kids Shoes",
+    "category": "kids",
+    "price": 699,
+    "image": "https://i.pinimg.com/736x/5b/ff/19/5bff1947be032b9ef52bcadc1c1a6cb1.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Kids Cap",
+    "category": "kids",
+    "price": 199,
+    "image": "https://m.media-amazon.com/images/I/61mOMwQjuCL._AC_UY1100_.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Kids Jacket",
+    "category": "kids",
+    "price": 899,
+    "image": "https://www.montecarlo.in/cdn/shop/products/523063141-2-32_1.jpg?v=1703592794"
+  },
+  {
+    "id": 37,
+    "name": "Kids Kurta",
+    "category": "kids",
+    "price": 499,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBTo1nfpBCPNnzeQy3KrrsIkBJqYLchSzlA&s"
+  },
+  {
+    "id": 38,
+    "name": "Kids Shorts",
+    "category": "kids",
+    "price": 299,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaEQQe86jtg4VifTB3QlgHgwGdNV_SKmJ2lA&s"
+  },
+  {
+    "id": 39,
+    "name": "Kids Sandals",
+    "category": "kids",
+    "price": 399,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7sWPayx1ohGdLBm5r7apSvhpmVW8SgCpyNA&s"
+  },
+  {
+    "id": 40,
+    "name": "Kids Party Dress",
+    "category": "kids",
+    "price": 1299,
+    "image": "https://i.pinimg.com/736x/53/b3/d7/53b3d74061ff679336dffb2e778878ab.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Kids Socks",
+    "category": "kids",
+    "price": 99,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNhQIygfFjTA_3Y_DV1j1JFAY_CCtNw4E3Ug&s"
+  },
+  {
+    "id": 42,
+    "name": "Kids Winter Set",
+    "category": "kids",
+    "price": 999,
+    "image": "https://image.made-in-china.com/202f0j00iUVonzyLACgB/Autumn-Winter-Kids-Clothing-Sets-Baby-Girl-Cotton-Casual-Children-S-Wear-Hoody-Pant-2-PCS-Girls-Clothes-Set-with-Bonded-Fabric.webp"
+  },
+  {
+    "id": 43,
+    "name": "Kids Hat",
+    "category": "kids",
+    "price": 149,
+    "image": "https://cdn.shopify.com/s/files/1/1890/6261/files/Photo_3-12-2023_6_22_37_pm_4_1024x1024.jpg?v=1705452929"
+  },
+  {
+    "id": 44,
+    "name": "Kids Sports Shoes",
+    "category": "kids",
+    "price": 799,
+    "image": "https://m.media-amazon.com/images/I/41zbYwONgnL._SR290,290_.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Kids Ethnic Wear",
+    "category": "kids",
+    "price": 1499,
+    "image": "https://www.okboss.co.in/assets/img/product/kids%20solid%20mehroon%20color%20festive%20ethnic%20wear%20dress.jpg"
+  }
+]

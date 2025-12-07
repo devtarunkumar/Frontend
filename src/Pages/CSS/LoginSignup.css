@@ -1,0 +1,195 @@
+/* ==============================
+        AUTH CONTAINER
+============================== */
+.auth-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 10px;
+  box-sizing: border-box;
+}
+
+/* AUTH CARD */
+.auth-card {
+  width: 100%;
+  max-width: 420px;     /* responsive width */
+  background: #fff;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* TITLE & SUBTITLE */
+.auth-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* FORM */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-input {
+  padding: 12px 15px;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-input:focus {
+  border-color: #ff4d6d;
+  background: #fff;
+}
+
+/* BUTTON */
+.auth-btn {
+  margin-top: 10px;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #ff4d6d, #ff758c);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  opacity: 0.92;
+}
+
+/* SWITCH TEXT */
+.switch-text {
+  margin-top: 18px;
+  color: #555;
+  font-size: 14px;
+}
+
+.switch-link {
+  color: #ff4d6d;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* DIVIDER */
+.divider {
+  margin: 18px 0;
+  position: relative;
+  text-align: center;
+}
+
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+  color: #777;
+  font-size: 13px;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 100%;
+  top: 50%;
+  left: 0;
+  background: #ddd;
+}
+
+/* GOOGLE LOGIN */
+.google-btn {
+  width: 100%;
+  padding: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.google-btn img {
+  width: 20px;
+}
+
+/* ==============================
+        RESPONSIVE
+============================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 35px 30px;
+  }
+
+  .auth-title {
+    font-size: 26px;
+  }
+
+  .auth-subtitle {
+    font-size: 13px;
+  }
+
+  .auth-btn {
+    font-size: 15px;
+  }
+
+  .google-btn {
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 20px;
+    margin: 20px 10px;
+  }
+
+  .auth-title {
+    font-size: 22px;
+  }
+
+  .auth-subtitle {
+    font-size: 12px;
+  }
+
+  .auth-input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .auth-btn {
+    font-size: 15px;
+    padding: 10px 0;
+  }
+
+  .google-btn {
+    font-size: 14px;
+    padding: 10px 0;
+    gap: 8px;
+  }
+}

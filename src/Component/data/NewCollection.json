@@ -1,0 +1,253 @@
+{
+  "men": [
+    {
+      "id": 1,
+      "image": "https://m.media-amazon.com/images/I/61kHoFE8mAL._AC_UY1100_.jpg",
+      "name": "Men's Casual T-Shirt",
+      "newPrice": 899,
+      "oldPrice": 1299,
+      "category": "men",
+      "type": "clothing"
+    },
+    {
+      "id": 2,
+      "image": "https://tiimg.tistatic.com/fp/1/007/829/breathable-soft-long-sleeve-formal-look-cotton-blue-color-cotton-shirt--749.jpg",
+      "name": "Formal Cotton Shirt",
+      "newPrice": 1199,
+      "oldPrice": 1699,
+      "category": "men",
+      "type": "clothing"
+    },
+    {
+      "id": 3,
+      "image": "https://www.jackjones.in/cdn/shop/files/900793001_g0.jpg?v=1745342669&width=2048",
+      "name": "Slim Fit Jeans",
+      "newPrice": 1499,
+      "oldPrice": 1999,
+      "category": "men",
+      "type": "clothing"
+    },
+    {
+      "id": 4,
+      "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000410499092004/jD16RqXjMT-1.jpg",
+      "name": "Leather Jacket",
+      "newPrice": 3299,
+      "oldPrice": 4199,
+      "category": "men",
+      "type": "clothing"
+    },
+    {
+      "id": 5,
+      "image": "https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/32073088/2025/5/5/b2f1014a-80c4-412f-9431-b07e8081deb71746454519054-Athflex-Men-Cotton-Fleece-Relaxed-Fit-Dark-Flex-Gym--Casual--1.jpg",
+      "name": "Casual Hoodie",
+      "newPrice": 1799,
+      "oldPrice": 2399,
+      "category": "men",
+      "type": "clothing"
+    },
+    {
+      "id": 7,
+      "image": "https://m.media-amazon.com/images/I/71I2QrobMRS._AC_UY1000_.jpg",
+      "name": "Casual White Sneakers",
+      "newPrice": 1799,
+      "oldPrice": 2299,
+      "category": "men",
+      "type": "footwear"
+    },
+    {
+      "id": 6,
+      "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/12288808/2022/12/28/af52eb95-8229-41b8-b9f3-8702c49b8b161672229761431-Roadster-Men-Navy-Blue-Washed-Denim-Jacket-7121672229760863-1.jpg",
+      "name": "Chic Denim Jacket",
+      "newPrice": 2199,
+      "oldPrice": 2699,
+      "category": "men",
+      "type": "clothing"
+    }
+  ],
+
+  "women": [
+    {
+      "id": 8,
+      "image": "https://media.istockphoto.com/id/682499872/photo/blonde-young-woman-in-floral-spring-summer-dress.jpg?s=612x612&w=0&k=20&c=MlSCsbLetAOT3LCpYf9xAvEJUB2Xu6SrMdTIqfv6h6I=",
+      "name": "Floral Summer Dress",
+      "newPrice": 1699,
+      "oldPrice": 2199,
+      "category": "women",
+      "type": "clothing"
+    },
+    {
+      "id": 9,
+      "image": "https://static.aceomni.cmsaceturtle.com/prod/product-image/aceomni/Lee/Monobrand/LWJK001003/LWJK001003_1.jpg",
+      "name": "Women's Denim Jacket",
+      "newPrice": 2299,
+      "oldPrice": 2999,
+      "category": "women",
+      "type": "clothing"
+    },
+    {
+      "id": 10,
+      "image": "https://peachmode.com/cdn/shop/products/attractive-white-peach-colored-casual-wear-printed-western-crop-top-skirt-set-peachmode-1.jpg?v=1669011677&width=2000",
+      "name": "Casual Top & Skirt Set",
+      "newPrice": 1499,
+      "oldPrice": 1999,
+      "category": "women",
+      "type": "clothing"
+    },
+    {
+      "id": 11,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjrxqW9FeIi0qIeCLsrk6DTgPl9RTWjLLW1g&s",
+      "name": "Trendy Hoodie",
+      "newPrice": 1399,
+      "oldPrice": 1899,
+      "category": "women",
+      "type": "clothing"
+    },
+    {
+      "id": 12,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkenHSm_AwUwiSU5vsiajdozNCGFlafZnlbQ&s",
+      "name": "Classic Handbag",
+      "newPrice": 1999,
+      "oldPrice": 2599,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 13,
+      "image": "https://www.atticsalt.in/cdn/shop/files/014E3DA2-B92C-4C90-91D6-53FEEC6EA010.jpg?v=1745481273&width=2048",
+      "name": "Floral Summer Dress",
+      "newPrice": 1299,
+      "oldPrice": 1799,
+      "category": "women",
+      "type": "clothing"
+    },
+    {
+      "id": 14,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3",
+      "name": "Women's Leather Handbag",
+      "newPrice": 2499,
+      "oldPrice": 3199,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 15,
+      "image": "https://m.media-amazon.com/images/I/61qDaOZzfKL._AC_UY1100_.jpg",
+      "name": "Trendy Sunglasses",
+      "newPrice": 899,
+      "oldPrice": 1199,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 16,
+      "image": "https://i.pinimg.com/736x/1a/80/f0/1a80f0bc10fa7936137979799f58cabe.jpg",
+      "name": "Elegant Gold Earrings",
+      "newPrice": 1499,
+      "oldPrice": 1899,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 17,
+      "image": "https://bellavitaorganic.com/cdn/shop/files/2_5e703d02-cb2d-43fe-8ce4-6aba0ff3d633.jpg?v=1720614756&width=1000",
+      "name": "Rose Perfume - 100ml",
+      "newPrice": 999,
+      "oldPrice": 1399,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 18,
+      "image": "https://5.imimg.com/data5/SELLER/Default/2020/11/VM/FK/UH/117747643/casual-ladies-footwear-500x500.jpg",
+      "name": "Designer Heels",
+      "newPrice": 1899,
+      "oldPrice": 2499,
+      "category": "women",
+      "type": "footwear"
+    },
+    {
+      "id": 19,
+      "image": "https://www.jiomart.com/images/product/original/rvaqddq44m/iloz-new-stylish-trendy-rich-look-black-steel-belt-new-designer-watch-for-women-premium-quality-latest-new-fashionable-black-analog-wrist-watch-for-girls-product-images-rvaqddq44m-0-202211251354.jpg?im=Resize=(500,630)",
+      "name": "Stylish Wrist Watch",
+      "newPrice": 1699,
+      "oldPrice": 2099,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 20,
+      "image": "https://pashtush.in/cdn/shop/products/pashtush-pashmina-pashtush-women-s-100-pure-silk-printed-scarf-ultra-soft-and-smooth-29430551052342.jpg?v=1628346485&width=1080",
+      "name": "Soft Silk Scarf",
+      "newPrice": 799,
+      "oldPrice": 1099,
+      "category": "women",
+      "type": "accessory"
+    },
+    {
+      "id": 21,
+      "image": "https://www.refinery29.com/images/11138492.jpg?format=webp&width=720&height=965&quality=85",
+      "name": "Stylish Denim Jeans",
+      "newPrice": 1599,
+      "oldPrice": 1999,
+      "category": "women",
+      "type": "clothing"
+    },
+    {
+      "id": 22,
+      "image": "https://img4.dhresource.com/webp/m/0x0/f3/albu/km/j/07/465ed1b4-e3c1-408a-a918-8b4db03ddc8c.jpg",
+      "name": "Elegant Party Gown",
+      "newPrice": 2499,
+      "oldPrice": 3299,
+      "category": "women",
+      "type": "clothing"
+    }
+  ],
+
+  "kids": [
+    {
+      "id": 23,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGB9vLat27Y7r_echgJi0Z706Q54DSlGBXnA&s",
+      "name": "Kids Printed T-Shirt",
+      "newPrice": 699,
+      "oldPrice": 999,
+      "category": "kids",
+      "type": "clothing"
+    },
+    {
+      "id": 24,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNvWXayJ_63nrUfGQr_d2KJK4ivP2rG7npmw&s",
+      "name": "Boys Denim Shorts",
+      "newPrice": 899,
+      "oldPrice": 1199,
+      "category": "kids",
+      "type": "clothing"
+    },
+    {
+      "id": 25,
+      "image": "https://www.cutedoll.in/cdn/shop/files/3158A.jpg?v=1715855457",
+      "name": "Girls Party Frock",
+      "newPrice": 1299,
+      "oldPrice": 1799,
+      "category": "kids",
+      "type": "clothing"
+    },
+    {
+      "id": 26,
+      "image": "https://images.meesho.com/images/products/592082302/htorz_512.webp?width=512",
+      "name": "Kids Cotton Hoodie",
+      "newPrice": 999,
+      "oldPrice": 1399,
+      "category": "kids",
+      "type": "clothing"
+    },
+    {
+      "id": 27,
+      "image": "https://fastcolors.in/cdn/shop/files/80018-BLACK_24ebf25b-0abe-4004-95b2-d50e421bb099.jpg?v=1751898122&width=2048",
+      "name": "Boys Casual Set",
+      "newPrice": 1099,
+      "oldPrice": 1599,
+      "category": "kids",
+      "type": "clothing"
+    }
+  ]
+}

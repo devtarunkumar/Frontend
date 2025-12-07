@@ -1,0 +1,128 @@
+/* ==============================
+        MAIN PAGE
+============================== */
+.latest-page {
+  padding: 50px 30px;
+  text-align: center;
+  background: #f8f9fc;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.latest-page h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  color: #222;
+}
+
+/* GRID */
+.latest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 35px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* CARD */
+.latest-grid .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #e6e6e6;
+  margin-bottom: 10px;
+}
+
+.latest-grid .item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* IMAGE */
+.latest-grid .item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.25s;
+}
+
+.latest-grid .item:hover img {
+  transform: scale(1.03);
+}
+
+/* Title */
+.latest-grid .item h3 {
+  font-size: 16px;
+  margin: 10px 0 4px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Price */
+.latest-grid .item p {
+  color: #ff4f6e;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ==============================
+        RESPONSIVE
+============================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .latest-page h1 {
+    font-size: 28px;
+  }
+
+  .latest-grid .item img {
+    height: 200px;
+  }
+
+  .latest-grid {
+    gap: 25px;
+  }
+
+  .latest-grid .item h3,
+  .latest-grid .item p {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .latest-page {
+    padding: 35px 15px;
+  }
+
+  .latest-page h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+
+  .latest-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 18px;
+    padding: 15px 0;
+  }
+
+  .latest-grid .item img {
+    height: 160px;
+  }
+
+  .latest-grid .item h3 {
+    font-size: 14px;
+  }
+
+  .latest-grid .item p {
+    font-size: 14px;
+  }
+}
